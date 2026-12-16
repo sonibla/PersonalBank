@@ -1,3 +1,4 @@
+> Archived: replaced by [moopro](https://github.com/sonibla/moopro)
 
 # PersonalBank
 An app I made to keep track of my spending. Please don't show this to an accountant: I used my own concepts, which probably differ a lot from real accounting
